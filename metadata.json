@@ -1,0 +1,6 @@
+{
+  "name": "Cirus Obfuscator",
+  "description": "Luau bytecode and VM obfuscator with RC4 runtime encryption, 512-bit checksum verification, anti-tamper, anti-hook, and anti-dump protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
